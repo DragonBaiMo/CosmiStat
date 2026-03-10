@@ -1,0 +1,5 @@
+## CosmiStat 配置文件
+# 日志输出级别：DEBUG、INFO、WARN、ERROR、NONE
+# 调整后使用 /cosmistat reload 即可生效
+ 
+debug-level: INFO 

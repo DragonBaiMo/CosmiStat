@@ -1,0 +1,22 @@
+# CosmiStat 多语言文件 (lang.yml)
+# 可自定义所有文本，支持 & 颜色码 和 PlaceholderAPI 占位符
+
+# ---------- 重载命令 ----------
+reload:
+  success: "&a配置已重新加载，共 {files} 个文件，刷新 {players} 名玩家，耗时 {time} ms。"
+  no-permission: "&c你没有权限执行此命令。"
+
+# ---------- 属性列表 ----------
+list:
+  header: "&a{player} 当前共叠加 {total} 个属性修饰器："
+  entry: "&e - {stat}: {value}"
+  cosmetic: "&6时装: {cosmetic}"
+  self-only-console: "&c该命令只能由玩家执行。"
+  no-perm-others: "&c你没有权限查看他人属性。"
+  player-offline: "&c玩家不在线：{name}"
+  usage: "&e用法: /cosmistat <reload|list [玩家]>"
+
+# ---------- 错误 ----------
+error:
+  no-mapping-folder: "&c未检测到 cosmetic-stats 文件夹，已自动创建，请添加映射文件后重试。"
+  invalid-cosmetic: "&c未找到对应的时装映射：{id}" 

@@ -1,0 +1,8 @@
+# 此文件为示例，复制后请根据实际时装 ID 与属性调整。
+# 文件名任意，以 .yml 结尾，存放在 plugins/CosmiStat/cosmetic-stats/ 目录。
+
+mappings:
+  EXAMPLE_COSMETIC_ID:
+    MAX_HEALTH: 2      # 平值 +2
+  RARE_WINGS:
+    MAX_HEALTH: 15% # 百分比 +15%
